@@ -91,6 +91,10 @@ document.addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('[data-wechat-qr]').forEach(b => b.addEventListener('click', () => {
       lastFocus = b;
       img.src = b.dataset.wechatQr; name.textContent = b.dataset.wechatName; idEl.textContent = b.dataset.wechatId;
+      const hasId = !!b.dataset.wechatId;
+      const lk = document.getElementById('wechatModalLink');
+      if (lk) { lk.hidden = !b.dataset.wechatLink; lk.href = b.dataset.wechatLink || '#'; }
+      copy.hidden = !hasId; modal.querySelector('.wechat-modal__hint').hidden = !hasId;
       modal.hidden = false; document.body.classList.add('nav-open');
       modal.querySelector('.wechat-modal__close').focus();
     }));

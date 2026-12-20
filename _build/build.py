@@ -81,9 +81,9 @@ def logo(path, lang, white=False):
 def area_link(path, a, lang):
     return rel(path, PAGES["area:" + a["id"]][lang])
 
-def wechat_btn(path, name, wid, qr, cls, inner):
+def wechat_btn(path, name, wid, qr, cls, inner, link=""):
     return (f'<button type="button" class="{cls}" data-wechat-qr="{rel(path, "assets/team/wechat/" + qr)}" '
-            f'data-wechat-name="{e(name)}" data-wechat-id="{wid}">{inner}</button>')
+            f'data-wechat-name="{e(name)}" data-wechat-id="{wid}" data-wechat-link="{e(link)}">{inner}</button>')
 
 def header(path, key, lang):
     t = T[lang]; n = t["nav"]
@@ -130,7 +130,7 @@ def contact_links(path, lang, cls="links"):
     wa = CONTACT["whatsapp"][lang]; w = CONTACT["wechat"]
     items = [f'<a href="mailto:{CONTACT["email"]}">{icon("mail","ico ico--s")}<span>{CONTACT["email"]}</span></a>',
              f'<a href="https://wa.me/{wa}" target="_blank" rel="noopener">{sicon("whatsapp",16)}<span>WhatsApp</span></a>']
-    wechat = wechat_btn(path, T[lang]["firm"], w["id"], w["qr"], "linkbtn", f'{sicon("wechat",16)}<span>WeChat</span>')
+    wechat = wechat_btn(path, T[lang]["firm"], w["id"], w["qr"], "linkbtn", f'{sicon("wechat",16)}<span>WeChat</span>', w.get("link", ""))
     if lang == "zh":
         items.insert(1, wechat)
     else:
@@ -166,6 +166,7 @@ def wechat_modal(lang):
     <button type="button" class="wechat-modal__close" data-wechat-close aria-label="{s["close"]}">✕</button>
     <p class="wechat-modal__name" id="wechatModalName"></p>
     <img class="wechat-modal__qr" id="wechatModalImg" src="" alt="WeChat QR">
+    <a class="btn btn--blue wechat-modal__open" id="wechatModalLink" href="#" target="_blank" rel="noopener" hidden>{sicon("wechat",16)}{s["wechat_open"]}</a>
     <p class="wechat-modal__hint">{s["wechat_hint"]}</p>
     <button type="button" class="wechat-modal__copy" id="wechatModalCopy" data-copied="{s["copied"]}"><span id="wechatModalId"></span></button>
   </div>
@@ -279,7 +280,7 @@ def team_cards(path, lang, full=False):
                 ch.append(f'<a href="https://t.me/{m["telegram"]}" class="chip" target="_blank" rel="noopener" aria-label="Telegram {e(m["name"])}">{sicon("telegram",14)}</a>')
             if m.get("wechat"):
                 w = m["wechat"]
-                ch.append(wechat_btn(path, m["name"], w["id"], w["qr"], "chip", sicon("wechat",14)).replace('<button', f'<button aria-label="WeChat {e(m["name"])}"', 1))
+                ch.append(wechat_btn(path, m["name"], w["id"], w["qr"], "chip", sicon("wechat",14), w.get("link", "")).replace('<button', f'<button aria-label="WeChat {e(m["name"])}"', 1))
             if ch:
                 links = '<div class="tm__links">' + "".join(ch) + '</div>'
         out.append(f'''<article class="tm reveal">

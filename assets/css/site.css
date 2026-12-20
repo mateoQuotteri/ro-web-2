@@ -433,3 +433,7 @@ ul{ margin:0; padding:0; list-style:none; }
   .reviews__head{ align-items:flex-start; }
   .reviews__actions{ display:none; }
 }
+
+.wechat-modal__open{ width:100%; margin:.2rem 0 .4rem; }
+.wechat-modal__open[hidden]{ display:none; }
+.wechat-modal__hint[hidden], .wechat-modal__copy[hidden]{ display:none; }

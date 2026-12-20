@@ -16,8 +16,8 @@ CONTACT = {
     "whatsapp": {"es": "5491130169196", "en": "18608934463", "zh": "5491130169196"},
     "instagram": "https://www.instagram.com/estudio_poi/",
     "linkedin": "https://www.linkedin.com/company/estudiopoi/",
-    # WeChat del estudio (es el de Soledad Frontani)
-    "wechat": {"id": "sfrontani", "qr": "soledad.jpg"},
+    # WeChat del estudio (cuenta "Estudio POI"). Si se conoce el ID, ponerlo en "id" y aparece debajo del QR.
+    "wechat": {"id": "", "qr": "estudio.jpg", "link": "https://u.wechat.com/kKVDAcHsEIVnjF0vQ713fSQ?s=2"},
     "google_reviews": "https://maps.app.goo.gl/aHkuJ1zapaoUEygk9?g_st=iw",
 }
 SITE_URL = "https://estudiopoi.com.ar"
@@ -187,11 +187,11 @@ TEAM = [
              "en": ["Attorney at Law. Industrial Property Agent. Real Estate Broker."],
              "zh": ["律师 · 工业产权代理人 · 房地产经纪人"]},
    "area": {"es": "Área de Propiedad Intelectual y Derecho Empresarial.", "en": "Intellectual Property & Business Law.", "zh": "知识产权与企业法"},
-   "whatsapp": "5491153143494", "telegram": "solefrontani", "wechat": {"qr": "soledad.jpg", "id": "sfrontani"}},
+   "whatsapp": "5491153143494", "telegram": "solefrontani", "wechat": {"qr": "soledad.jpg", "id": "sfrontani", "link": "https://u.wechat.com/kFDe1ChD3qWOVGCNNIrqWAk?s=2"}},
   {"name": "Roxana Goldemberg", "photo": "ROXI.jpeg",
    "lines": {"es": ["Abogada. Agente de la Propiedad Industrial."], "en": ["Attorney at Law. Industrial Property Agent."], "zh": ["律师 · 工业产权代理人"]},
    "area": {"es": "Área de Asesoramiento Jurídico Empresarial y Derecho Comercial.", "en": "Corporate Legal Advisory & Commercial Law.", "zh": "企业法律咨询与商法"},
-   "whatsapp": "5491134843147", "telegram": "roxigoldemberg", "wechat": {"qr": "roxana.jpg", "id": "roxigoldemberg"}},
+   "whatsapp": "5491134843147", "telegram": "roxigoldemberg", "wechat": {"qr": "roxana.jpg", "id": "roxigoldemberg", "link": "https://u.wechat.com/kLDbKo3HnEKEWn8AnEtkW9U?s=2"}},
   {"name": "Federico Molina", "photo": "FEDERICO.jpeg",
    "lines": {"es": ["Licenciado en Comercio Internacional."], "en": ["Bachelor's degree in International Trade."], "zh": ["国际贸易学士"]},
    "area": {"es": "Área de Negocios Internacionales.", "en": "International Business.", "zh": "国际业务"}},
@@ -317,7 +317,7 @@ T = {
     "body": ["Nuestro equipo integra abogados, agentes de propiedad intelectual y profesionales de distintas disciplinas, con una visión orientada a brindar soluciones prácticas, estratégicas y coordinadas.",
              "Trabajamos conjuntamente con una red de colaboradores y corresponsales nacionales e internacionales para atender las necesidades específicas de cada cliente."],
     "button": "Conocer al equipo",
-    "wechat_hint": "¿No puede escanear? Busque el ID de WeChat:", "copied": "¡Copiado!", "close": "Cerrar"},
+    "wechat_open": "Abrir en WeChat", "wechat_hint": "¿No puede escanear? Busque el ID de WeChat:", "copied": "¡Copiado!", "close": "Cerrar"},
   "reviews": {"eyebrow": "Reseñas de Google", "title": "Lo que dicen nuestros clientes.", "all": "Ver todas en Google", "leave": "Dejar una reseña", "note": "", "prev": "Anterior", "next": "Siguiente"},
   "assoc": {"title": "Formamos parte de las siguientes instituciones"},
   "contact": {
@@ -399,7 +399,7 @@ T = {
     "body": ["Our team brings together lawyers, intellectual property agents and professionals from different disciplines, with a vision focused on delivering practical, strategic and coordinated solutions.",
              "We work alongside a network of domestic and international collaborators and correspondents to meet each client's specific needs."],
     "button": "Meet the team",
-    "wechat_hint": "Can't scan? Search for the WeChat ID:", "copied": "Copied!", "close": "Close"},
+    "wechat_open": "Open in WeChat", "wechat_hint": "Can't scan? Search for the WeChat ID:", "copied": "Copied!", "close": "Close"},
   "reviews": {"eyebrow": "Google reviews", "title": "What our clients say.", "all": "See all on Google", "leave": "Leave a review", "note": "Original reviews in Spanish.", "prev": "Previous", "next": "Next"},
   "assoc": {"title": "We are members of the following institutions"},
   "contact": {
@@ -481,7 +481,7 @@ T = {
     "body": ["我们的团队由律师、知识产权代理人及多领域专业人士组成，致力于提供务实、具战略性且协调一致的解决方案。",
              "我们与国内外合作伙伴及合作律所组成的网络携手，满足每位客户的具体需求。"],
     "button": "认识我们的团队",
-    "wechat_hint": "无法扫码？请搜索微信号：", "copied": "已复制！", "close": "关闭"},
+    "wechat_open": "在微信中打开", "wechat_hint": "无法扫码？请搜索微信号：", "copied": "已复制！", "close": "关闭"},
   "reviews": {"eyebrow": "Google 评价", "title": "客户评价。", "all": "在 Google 上查看全部", "leave": "发表评价", "note": "评价原文为西班牙语。", "prev": "上一条", "next": "下一条"},
   "assoc": {"title": "我们是以下机构的成员"},
   "contact": {
